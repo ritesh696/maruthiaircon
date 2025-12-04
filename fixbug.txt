@@ -1,0 +1,7 @@
+Key Tools for Building Java Projects
+Modern Java projects rely on build systems to automate the process: 
+Apache Maven: Uses an XML configuration file (pom.xml) to define project dependencies, the build lifecycle (compile, test, package, install), and project structure. This is a very common standard for Java projects.
+Gradle: A more modern and flexible build system that uses a Groovy or Kotlin DSL (Domain Specific Language) for its build scripts (build.gradle or build.gradle.kts). It is widely used, especially for Android development.
+Apache Ant: An older, XML-based build tool. While still functional, it is less common for new projects compared to Maven or Gradle, which offer better dependency management features. 
+
+
